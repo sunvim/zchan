@@ -24,7 +24,7 @@ Add zchan to your `build.zig.zon`:
 ```zig
 .dependencies = .{
     .zchan = .{
-        .url = "https://github.com/<your-org>/zchan/archive/<commit-hash>.tar.gz",
+        .url = "https://github.com/sunvim/zchan/archive/<commit-hash>.tar.gz",
         .hash = "<hash>",
     },
 },
